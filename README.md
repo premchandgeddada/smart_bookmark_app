@@ -7,7 +7,7 @@
 
 A minimalist, real-time bookmark manager built with **Next.js App Router** and **Supabase**. Designed with a focus on clean UI ("Apple-style" aesthetics), security, and instant state synchronization.
 
-**[🚀 Live Demo](https://your-vercel-url.vercel.app)**
+**[🚀 Live Demo](https://smart-bookmark-app-steel-six.vercel.app/)**
 
 ---
 
@@ -23,7 +23,7 @@ A minimalist, real-time bookmark manager built with **Next.js App Router** and *
 
 ## 🛠️ Tech Stack
 
-- **Framework:** Next.js 14 (App Router)
+- **Framework:** Next.js  (App Router)
 - **Backend:** Supabase (PostgreSQL, Auth, Realtime)
 - **Styling:** Tailwind CSS
 - **Language:** TypeScript
@@ -52,5 +52,5 @@ A minimalist, real-time bookmark manager built with **Next.js App Router** and *
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/your-username/smart-bookmark-app.git](https://github.com/your-username/smart-bookmark-app.git)
+git clone [https://github.com/premchandgeddada/smart_bookmark_app]
 cd smart-bookmark-app

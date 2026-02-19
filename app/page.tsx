@@ -27,7 +27,7 @@ export default async function Home() {
         <div className="mb-10 flex items-baseline justify-between">
           <div>
             <h1 className="text-3xl font-semibold tracking-tight text-gray-900">
-              Bookmarks
+              Manage Your Bookmarks
             </h1>
             <p className="mt-1 text-sm font-medium text-gray-500">
               {user.email}
